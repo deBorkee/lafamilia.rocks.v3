@@ -1,5 +1,21 @@
 @use "colors";
 
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto/Roboto-VariableFont_wdth,wght.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Parisienne';
+    src: url('../fonts/Parisienne/Parisienne-Regular.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
 ::selection {
     background: colors.$blue--dark;
     color: colors.$white;
