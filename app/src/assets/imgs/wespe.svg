@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Wespe</title>
+  <path d="M226 63C211 28 195 12 170 4m116 59c15-35 31-51 56-59" fill="none" stroke="#454d70" stroke-linecap="round" stroke-width="22"/>
+  <circle cx="256" cy="127" r="95" fill="#f2c04b"/>
+  <path d="M256 32a95 95 0 0 1 0 190Z" fill="#e99b3d"/>
+  <path d="M256 146H83C37 146 0 182 0 226s37 79 83 79c41 0 69-23 95-54l78-92Z" fill="#f1f3fc"/>
+  <path d="M256 146h173c46 0 83 36 83 80s-37 79-83 79c-41 0-69-23-95-54l-78-92Z" fill="#dfe5ff"/>
+  <path d="M198 280h116c-4 72-14 123-58 191-44-68-54-119-58-191Z" fill="#f2c04b"/>
+  <path d="M256 280h58c-4 72-14 123-58 191Z" fill="#e99b3d"/>
+  <defs>
+    <clipPath id="abdomen">
+      <path d="M198 280h116c-4 72-14 123-58 191-44-68-54-119-58-191Z"/>
+    </clipPath>
+  </defs>
+  <path d="M185 300h142v37H185Z" fill="#454d70" clip-path="url(#abdomen)"/>
+  <path d="M190 363h132v37H190Z" fill="#454d70" clip-path="url(#abdomen)"/>
+  <path d="M205 423h102v30H205Z" fill="#454d70" clip-path="url(#abdomen)"/>
+  <path d="M256 184 176 280h80Z" fill="#f2c04b"/>
+  <path d="m256 184 80 96h-80Z" fill="#e99b3d"/>
+  <path d="m248 468 8 31 8-31Z" fill="#454d70"/>
+</svg>
